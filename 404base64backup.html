@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, follow">
+<title>404 Page not found | Kooros Moabber</title>
+<link rel="icon" href="data:image/x-icon;base64,AAABAAEAEBAQAAEABAAoAQAAFgAAACgAAAAQAAAAIAAAAAEABAAAAAAAgAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAABbn6APr39QAKCgoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEQARABEAEQARABEAEQARAzMzMzMzMzMzMyMzIzMiIzMzIzMjMzIzMDMiIiMzMjMwMyMzIzMyMzMzIzMjMzIzMzMyIjMzIiMzMzMzMzMzMzARABEAEQARABEAEQARABEAAAAAAAAAAAAAAAAAAAAAD//wAA//8AAJmZAACZmQAAAAAAAAAAAAAAAAAAgAAAAIAAAAAAAAAAAAAAAAAAAACZmQAAmZkAAP//AAD//wAA">
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#222;line-height:1.5;overflow-wrap:break-word}
+a{color:#005fcc}
+button,input{font:inherit}
+:focus-visible{outline:3px solid #0078ff;outline-offset:2px}
+.menu-bar{display:flex;flex-wrap:wrap;align-items:center;background:#1a1a1a;padding:0 1rem}
+.logo{display:flex;align-items:center;padding:.6rem 1rem .6rem 0;min-height:44px}
+.logo img{height:42px;width:auto;display:block}
+.main-menu{display:flex;flex-wrap:wrap}
+.main-menu a{display:flex;align-items:center;min-height:44px;color:#fff;text-decoration:none;padding:.5rem 1.2rem;transition:background-color .2s}
+.main-menu a:hover{background:#404040}
+main{max-width:900px;margin:0 auto;padding:1.5rem}
+h1{font-size:clamp(1.8rem,7vw,2.6rem);line-height:1.15;margin:0 0 .6rem;color:#2a2a2a}
+h2{color:#2a2a2a;font-size:1.3rem;border-bottom:2px solid #ddd;padding-bottom:.3rem;margin:2.5rem 0 1rem}
+.code{margin:0 0 .3rem;font-weight:bold;color:#b3261e}
+.tried{background:#eee;border:1px solid #ccc;border-radius:6px;padding:.6rem .9rem}
+.tried b{display:block;word-break:break-all}
+.actions{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:.5rem 1.2rem;background:#333;color:#fff;border:1px solid #333;border-radius:6px;text-decoration:none;cursor:pointer}
+.btn:hover{background:#555}
+.btn:disabled{opacity:.6;cursor:default}
+.btn.light{background:#fff;color:#222;border-color:#ccc}
+.btn.light:hover{background:#ddd}
+.btn.light[aria-pressed=true]{background:#2a2a2a;color:#fff;border-color:#2a2a2a}
+
+.scope{background:#1a1a1a;color:#eee;border-radius:8px;padding:12px}
+.scope canvas{display:block;width:100%;height:220px;border-radius:4px;background:#0b0f0c;touch-action:pan-y;cursor:ew-resize}
+.verdict{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .8rem;min-height:4.6em;margin:.6rem 0}
+.badge{font-weight:bold;border-radius:4px;padding:.15rem .7rem;background:#ff6b5e;color:#1a1a1a}
+.pass .badge{background:#5ee08a}
+.meters{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 .6rem;padding:0}
+.meters div{background:#2a2a2a;border-radius:4px;padding:.4rem .6rem}
+.meters dt{font-size:.75rem;color:#bbb;line-height:1.25}
+.meters dd{margin:0;font-size:1.15rem;font-weight:bold;font-variant-numeric:tabular-nums}
+.scope label{display:block;margin-top:.6rem;font-size:.95rem}
+input[type=range]{width:100%;height:48px;margin:0;accent-color:#0078ff;touch-action:none;cursor:pointer}
+.small{font-size:.85rem;color:#666}
+
+form.search{display:flex;gap:.5rem}
+input[type=search]{flex:1;min-width:0;min-height:46px;padding:0 .8rem;font-size:1rem;border:1px solid #ccc;border-radius:6px}
+.results a{display:flex;align-items:center;min-height:46px;border-bottom:1px solid #ddd}
+.routes{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:.6rem;padding:0;margin:0;list-style:none}
+.routes a{display:block;height:100%;border:1px solid #ccc;border-radius:6px;padding:.8rem 1rem;text-decoration:none;color:#222;transition:border-color .2s,background-color .2s}
+.routes a:hover{border-color:#2a2a2a;background:#f5f5f5}
+.routes strong{display:block}
+.routes span{font-size:.9rem;color:#555}
+footer{background:#2a2a2a;color:#fff;text-align:center;padding:1rem;font-size:.85rem;margin-top:2rem}
+@media (max-width:600px){main{padding:1rem}.main-menu a{padding:.5rem .7rem}}
+@media (prefers-reduced-motion:no-preference){
+  .intro>*{animation:in .45s ease both}
+  .intro>:nth-child(2){animation-delay:.06s}.intro>:nth-child(n+3){animation-delay:.12s}
+}
+@keyframes in{from{opacity:0;transform:translateY(10px)}}
+</style>
+<noscript><style>.lab,form.search,#report{display:none!important}</style></noscript>
+</head>
+<body>
+
+<div class="menu-bar">
+  <a class="logo" href="/"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJIAAAB+CAYAAADP/Uh3AAAhAklEQVR42u19e1yUZdr/dT/PgAIqaaIoSmhqG6bru2uttbZqaVlba+5nx7bSzG23tnqrd2m3zH77jvZuruKpg1qaVmimO0Rg4gFNBBEFkYOcGWbkzDAzHIaBAebw3NfvD54bHxGUwwCDPt/PZ/z4mXnm4Z77+d7X6b6u6waQIUOGDBkyZMiQIUOGDBkyZMiQIUOGDBkyZMiQIUOGDBkyZMiQIUOGDBky3Aikv/+gSqXi5s+fzwEAxMXF0XXr1lH5MciQIaN/gYgEAGDr1q2/SEpKWnLu3Lkl+/btm8KklDxDMrpKJA4A4FjMiQgUkZGZ8U8AgEuXLnnIMzS4oejvP+g7bLgFAJwAAL4+vk3yI5CJ1CM4nA4eABQICHanfUBUGiG98zEopYQQgu7mOCEicByHvdAag4dIgMxdJDCAara3REQ3FArY2wUyqCTSQBv8hBA8HhOza+Z99z3a1NJCeUI47HochA4ZMoSrqKjIfuCBB5apVCrnunXr8OryGLAQDo4bN847Ojo6ZuzYsePtdjvtZmiHDhkyhIs+Hv3Fq39+dbNareaXLVsmuLWxHRcXt48Z2wUFBf/oT2ObeY65eXnHsRegiLg3LGwhAIBareYHcl7PnDmjQERy5MiRP2IvkXjhwv8T54l3f4lEBp7UTsFpazV1qEAp9RCoABzhOh4bMhJS8PDwBEKInQB4PHj//a8AwE9KpXJA1dz8+fMpIQQLCwv/CgCUAggE0cPhdAJHxOFjZwuLAs/zyPMKJwDwgRMmmAaNaiNuwCTSOgiO4zguISEhPCoq6rMpU6Z4Wm3Wa6PsztZ/CPHga6qqWh6aN/fh3z759HpeocCAgICnP/roo5kcx2UqlUo+PDy831WBWq3mCSF0+/btcwMCAuYCANfc1EQOR0X9SavVan18hnoKBGjr77j2h3l4ePAGQ1XLW2+9Ezp+/PgHAQCcTicPMEjiSPHx8RLVph0Q1ZaVk3OYjeHc+XMbunGLoRWVlQWidsO0tLStPVUFrpzT5ORkNdO6RUW6+O7cw2A0RrG50BUVvT5oVJv7+czEU3wgis6kilKpxJycHMWMGTNaykpL94wfNy4UANDf3/+FFStWfAQAtcyQh37csySEUJVKFTT57slPi54oyc/XfIGIXE5OjiI3N7dTKTlr1izF1KlTHUajsY0D3GCKbF9rbA+8REpITNzSlVWoUqk4RCRvvfVWYHW1qY5Jpbi4uNeZ0dvP88kDAFxKvfQhk0alZWVX5s2bN1QMA5CbfF8BAGAwmY6wuSjqhUTiBmC/bVDuq4lZCuTTTz8tLSopjmJud1BQ0F/vAhg6f/78/rSRCMdxwuuvvz4sYHzAy6KgJ7orV76Kj49viY2NVfS38O/Ph8oTQtDhcDRffUvAwUSm8PBwgogkvzD/s6bmJgcAQEBAwIytERGPEkKwv2wlROQQEZ5++unl/v7+4wEAqqurzd+r1V+x9JyeEIAOArXGAwC88MILE3Q6XSYiOhGRajS61QOh2nIkqi2xi6qt/T0KCgpOMpVSoNEcl6rv/vodxcXFKW0b4BkZX3RnDEy1mSSqTefOqg0RFYQQYf369Q9u2rTp9OTJk2cAgAAApLS0qA4AoKGhYTBJJo4AgczMzC8cTgcAAIwbN27RZ5999gtCCO3rAKVareY5jsPw8IOP+o/z/yUAYGNjozMjI2Mnk5rduR8FNxdJiEgYs48cObLUaDTWi8R32mw2TEhMWAsAnmx1DZRESkhM2NLdVSjex6O4tDibGd0pqSm7+iMUwCRObl4uc9tpbm5utyViR8a220kklqhGCBHOnTv3t3nz5v3g5+c3DACgpqZG+Omnn1Y+/OuH13IcZ3fTDdAbIi4ujgcAh1aj3SMa3TRwYqDyxRdfDOAIJ/RVoh4icoQQ3Llz530TAiY8gYjgdDpJQUHBZz3dN+DcVSJJRLsiMzNzu0h2GyKiwWgsDwsLmzdQQbyO3f8eSyQSEhIyurraZGBS6cSJEx/05W9j901NTd3BpFFxcfFlAFCwMQ2URAJXbyACACxatGiMTqc7Ko6vBRHxypUr6du3b58yEDEXVxNJen1m5uVNbXGc0lLtnDlzvAgh4GqVLQY84Z133hljMBpqGXnPnTv3lx6O/zpju8gdiMQGFhoaOqu0pCRXSqLc3NzDM+bOHTnQg2wjUlaWK4jEISL56KOP7rPU1zcjIqWUYnR09LK+WCxsfIkXEt9ixC2vrDQtXrzYT7RHyWAnEmFG3smTJ5+sq6sziuNyCIKASRcvfirGkAY85YJNdmZm5lUiJfSMSFLjNicnK5w93MJCTUIfhAIIIpLg4GDP0rLSfDb2lJSU0F6M3aXuf6+NavZwYmNj37JYLE42qPr6euHs2bOvsQfoDpUiriYSWxj79++f39zcLCAitVqtuGvXrrmuzFVCRJ4QAsePH1c6nU6KiNRsNjd/+OGH9/S0CqdDIhUX/7coaXmXDFr66mwyRA8CAIBPTU3dJlCKiOhARKwyGGrDf/jhKckDcoMsJAmRsjJ7rdra3/NK8ZULzG65fPnyfleubFG68SUlJbGSAGR4byTfVWPb0EYkjUa7SvzMs1+0B9P/SqXSt6CggMUzmhERS0qKclQq1UzpYN2tti4rM8slEonNBSEEYmJiVjL1VlNT07x69eopANBrSaxWq3lEJAcP7nvIarVSRKTNzc34zTff/KY3Uq+NSEbDYaEVVHflSnRoaOgs6XyJ9++yICAiMTxPnTr1j/Pnz285d/78hsTExK3R0dF/lz4Etp2hUql+VlxcnNHOMzv2xhtv3DmQnll/BCSvrwUgsGjRIp/KysorTColJyevd4VUYhLn8uX0g1dzjooSAIDvjR0mIdJpqSCoqa21abXasNDQ0IVtsSaO65pmYRO8fPlyn9ra2gppHq9ery+ReCkKAIBDhw4tqKqq0ouX2CmlmJqauoPlN/XXntNAuv8deVTJyRc+wFb3DQ1GY9nKlSvv6E0ogNmg27ZtCzKbzQ0Sz3B5b8fMJN3x48efKysry22fv22xWDAnJyfm66+/fgYAhnRrgl955RXvurq6XER0CoLQgohOfaU+U3QvOdGoftlqtVrZ6mhoaMDExMS33MmoHgAiEQCAf/3rX+Nqamrqaau9iPHx8a/2RjqzMZ07d+7f4nCF8vLyKzNnzvTpicvf2bgBYHhMTMzKkpKSE2azuUUQBCeTrC22FtQUapJjT516XaVSjW/3vc6JVFtbW4CIKAiCAxGxvLw8j4nwxMTE9Xa7HcXdezSZqmsjIiKWuptR3S0iJfSeSFIpnJGZ8SVbZDqdLqsnUWepylQqlb56vb6cPdiEhIS1LjIdiOhQtS38kJCQh7KzszWISJ1OpwMR7WyeSstK63bu3PmUVKjckEg1NTXtiZRxzz33DM/Ly4uQbneUlZXlhm7bNssdjeoBJBL5+uuvZzU0NDgRER0OBx48ePApUb31KHJ+5syZv0iM+LoNGzZMIIT0uPGGdDNdouaWFhYWxtTX1yMiCuKrlUClpdkJCQlvPKZUjrqhNLoBkZzijSq02sJkqUGWm5t7etWqVX7ualQPBJGkUkmr1bC6OZqdkx3TE7uRZRiUlJSktRUbpKft7elYRXtL+j3v77///rWioqJLDofjGvvIZrOhVqtJPHnypBIAvDtQhdBl1SZlJYtUIyKmpqfvYUb1QEeqXeG1xbuQSKxYMTz84BKn04mISBsbG+2ffvrpzwGAdHW+2HUHDx58wmazISIKVqvVtmPHjvu7O+/tVdGzzz47MT4+/v3KykpNewPbbDbbcnNzD0dGRj4q7ZMgqkDSLWNbIpEEKv4HEYWGhgY8Ex+/ejAY1d2RSK4kErNrAEBRWlpymUmSixcvft3N7EUOACA/P/9wWxZmQf5JqQrt7sA2bdp0X0FBwQaj0WhsTyCTyWTOycnZsXv37lnddvlvLpEEgU1EdU21NeanmKW9+SHuK5Hit7g4Cs0DAMTHx/83I4HJZGpcs2ZNQFe2M8QyI3j33ZCHzGazHREFh8OBUVHXODVdLVeCzz//PDgrK+uo1WptknDHjojO8vLyiosXL769fft2fymJuxuEvGFiG6WAiEjMZnN9VGTUwscXPh4pps1SNyxP6wVcns1FCSHwxRdfHDKZTFUAgKNHj/Z57LHHXgYAWLt27Q2JtHbtWoKI8Oyzzy/39fX1AABSUVFR8PbbIcfFhUC7s3AEocnOcUThcDi8pJKTUkoopV6IyJtMJoVLShCvUW2113ptlZWVmYPNqO5WZNvFEkl6r5SUlLZcpbKysiKWq9TZamcByDVr1oyrqampZnZqQkLC270d44YNG2Zcvnz5E5PJdJ1qq6urq8/Pz/9i165dv+rAu+udamNEqqqqymW5N7ckkRITXE4kUX2RjRs33lNXV9fCItKHDx9eeaNQAHs/ISHhPebwmEwmw/vvv+/XU7u0vbG9Zs2agJSUlA8MBoOuPaHq6+sdxcXFh9Rq9aJeG9vtiaSv0ud0yfUbBFAoWoVqu9r/zX2xrcNIkZOTxeryUavVXoDWPTLSWc7RypUrh+r1+jxJJsFmV8W5pPE+pVLpGxcX97per09hkXiG5uZmzM/PPx8XF7cMAEb0yv0fhETiAIC/0UtUz3x2dvaPEtW2FQB4lUrlebPvd6dYghmsh74/9JuWlhZERNrU1EQPHTr0m45CAYwox49H/77VUUbBYrG0fPnll/feMJrcAwnVzkzxjImJWarRaBLFUANrAdWao6TT6SIiIv65ePFivxsWGLBBIiJ55513fK5Xbe5LJDam999/f2xxcfFlo8lUpq+qKq0yGMoMnbz0en2ZpaGhSZwsajabLVVVVZ1ebzAYyqqqqkpramrKMjMzs/74xz+O72oyGcsj0mg0SezhZGZejuhIArJGFlqtti3nKDc393BfbYIjIrl06ZKH9N5bt25dWFBQoO9oi6S4uLjpq6++WtJZHEshlgOhODmOweiREUIU/v7+dw8ZMsSnu9/19fUd7uvrO7wr1wqCcOeIESMU3WwrJly5UrhtypS7DxHCYVDQpMWbN2+eRggpVKlU3Lp166jY50gIDw+/39/ffx4AoM1mI9nZ2du70hCipzbc7NmzHQAAo0aNGnH48OGlQUFBz48aNWoYAAg8zysAAJxOJ9TW1sZX11UfmDlzZiIhBJYtW3ad56hQKpVeI0eOJHV1dZiSkuJLkfKDjUhNTU3UYrHUDB8xAgSnE8kNunKK/SLbNlEREAmQDhqboaRbG6LCw4M0NDbWUUppNwhOEZEsW/bgj8HB95VMnBgYOHz4cO+HH374zwDw7tq1a7l169YB6/o2bdq0EB8fHw4AsKKiIm3ZsmUJYiYqdWVxJSGEin/X76WXXvrrvffeu2rSpEmTpNc2NDRgdXX1UY1Gs2Px4sUn24UdrhM2ik8++aRUbPkLiMgP8xk2YrC0y2HFlb6+vgatVvtfgYGBxGKxuOz+DVdnFQICAqBQo8GAgAAzQFt3kq60g+LDw5OaQ0Iq90ycGPh/AICTJ09+fsWKFRsBoFalUik4jnNu3Lhx6qRJk54UHxin1Wp3AkCLaJvR3mZZKpVKygipUqmCf/vb374cGBi4fOzYsWOk19bW1jbo9ZXhyckXd7/88svJLMotCAJ/wxhiZ40pBaE1hmEwGG4Zr20gwCLMISEhE2tra80sNnT2XFthxBAAgOSUC+uZoVtdXV2kUr05oofpJ51i//79D+fl5e2vrq62tX/eVVVVpSkpKes++OCDST1KtbVYLHb2arBY7I7WKgWZSH0QCsjKyvpCEqDMBgAvRCSvvfbayKoqfTkj2aVLFz90kctP9u/fP+L06dNKg8HwQ0NDg9TPtzc2Nrbo9fqLSUlJf5N4ZdA+T6lLoZU33/zrAzzliR2RDh3Ke61fv+mQn5/fXYgCAvC9bm7eHz2mfX1hZGJi9qaRI0f6UgqU465fQSj5lwABjuNYF//O7CipDqUcIby1qal4yt13vw8Azm62+kMAgIsXL34+efLkVd7e3h7+/v7TIyIilnAcdyg+Pv4PY8f6BwAAraurs0ZGHg5DRLJ27VrsbaPSbds2/WLBgvl7x4wZwxwKuyAIHM/ziry8PMOXX34Zsnv37nMsr2z37t0EAJy97clAamtr89tFtt1ZIhEAAC+vUQFiBLlPYbfbtQDg2ZP5YCu8oKDgmKRu/yQA8KWlJRksPJCVlXXAldkIAADvvfdeYEJCwrqyslK95Oc4EVEwm82OgoKCqEOHDi2QRrNZSky3dLhareZVKhX3+uuvD6ttt9dW5d4BSZFIXuPLyspqbDYbNjU1YUtLS6evpqYmtNvtgiAITkEQnHa7nTY3N2OLzYYttpbWV7vvWK1WtNlsaDQas3pBJB4AICJC/VuWSFZfX98SFha2vampiYrFlVStVs91ZVWydJyzZs3yO3v27FtFRUX57RdJc3MzlpWV/RQXF6cEAC/puLsSMyPSoxVeeeUV7w0b/p0+cuSoaZRSJ8dxCoPBkOvv7z+9v7u2dhNDv4/6fq7fSL8hNpsNeZ5vH/8BAAAfHx9iMBhocHCw6p577vkVAEB6enqk0Wjc7e3trXA4HLQzh0QQBIXFYjErlcrEHnpRBBFh+vTpHtHR0WmTJk0KFgQB7A478Rrq5QQARWFhYfK0adMewtbJRlf37iSEsD6XHidOHFv2s5/d+9dx48bP9fT0vOb68vLy7NLS0j1r1649eOrUKaNkIdAbjusmm7a3nLGdmZnZdmZc3Nmz/+5vo/vMmdOvSdRL63RTikePHn2+j9viEFb+zRAbe/JxrVZ7pLGxsX1GLBYVFRmTkpI+ZLlUt8WhNmKsBMLDwzu9RqlUkvDwcOR5vq1npQfPDxG/26Xu/b087IUiIlm4cKE6OHj6B6NH+42jlNoVCoWioqJC9/nnn0eJkp/2YdxNkDT+oISQGACIiYyM/OX06dOf9/f3f9nHx2c4x3E0KCjILygo6J9Tp059e8WK5T/Gxp5Z/8Ybb+QjYscnRN0sjYQV092aaSSJW/qzAwfbMD1//vwm6epPSkp6tz/HIT5TXrLIhp08efJ/jEZjhdC6a9y2z2az2zBfk5+8d+/euZ3tMypu1qNfEKhz2bJlghhboIOxVR+4V9tACgAkJiZmr5eX1+IRI0Yo6uvrG9Vq9UEA6JXL3xWhpFarOTHKLQAAbN68+WfzH3nklcAJE5b7+fn5Sa7lGhoarOXlZVGFhdrtS5YsSYJre4532UZyIiJW19aav/vuu0XtVhTpipcwODIk+1ciDWRjWKlttHfv3nm5ubkHDAaDvYMotz4jI2Pjhq0bpkvvcVPv7QblSFSsA3dmZWV9plKp7gAA4Hn+hmkUA3mSYfeJlDAgRGIl19JXPxxsNiQiIuIPRUVFMU1NTdfFyUpLSzWxsbHvzps3z79dQhzXiyqSa+raBETEmpoa3X/+85+/AIBHB9KJbbr7uKKdy61OpP78vStWrLgzMTHhjcrKyrR2z1RoaWlBrU6X9MMPP/wJAIZ2N35007o2Rp7m5mYnvZowh06nEy+lpsa8+uqrP2c7w2q1mjXkIunp6fFJSUkqdywYuJ1UG3OQtmzZMu/KFV2NNEAvCIIdEWllZaV269atj7VXgT2Wjjeq/S8rK8uNiYl5uaampkpSE4UGg6HpxIkTq6UG+7Fjx95ERGxsbLTt3L3zYXerxr3NbCQCAGTJkiV3nDp14sXCQk281doo1WROq9XaUlJaGpuYmLhqzpw5o3pt496ISGz3f8+ePeNzc3P3i/nHbcE0nU537quvvprxzDPP3Gs0Gi3s/bLyMu2jjz56pztVoLiD+z+Q+O67fYuys7OPmM1mR3v7qKKyovDUqVNP9So//GaRbekkR0VFLS0pKdFJyVRXV2fVaArEBl0CZX0C0tLSDrlTt5Lb1Gu7Tl2FhYXNzs3N3WM2m+ulHfcKCwv39GouurJFIg1gKR97bFRWVtZmi8VivzYZTqCIFMXyFgelFKOPRb/pLg/qdjO2bxaE/Oabb+4uLCxMF1s9CBqN5lOXEclsNueKhrYNEQWDwZAlvUZq84QdOPBgfkFBqjgQJ6UUKW2NGog9KASTyWjf+ckn/0XIwLcEvN2J1M6lHwIAEBsbG8nmIi8vb7tLDrWpq6vjmpqbfQGAw9Z0Cc5ms/m032tSqVScRqMZsvKFFy7YbC2VovMG0vARxxEiCAKMHu3n8ejixd+NGnXncAAA9wsLULjdIO7lCSqVivPyGur6s/KCg4M9T548Odtqtf7y0KFDj+fnZ8/98ceI+ztL0jp69Oi7zFZqlUZXJVKbihMj5HHx8fvc5giJ21wiSe3WpKQLR1whkXp61BN8++23vxZTDyii4BSPjBAodUqspjZ7yel0OjBsf9if3OJQm2vOIkm8zYmUdMTlqk2iP3lmmHVk1yAiCIIwo6mpKa2urtYBwPEAoOA4jiOEBwAQgFJBECgCIdCaI6ygix9bvHX16tVTFixY4BwoT06lUnEcxxHJrvWgbBp2q4FTq9VTjh07tjIjM+OAXq/PbGhoaB+ioK0SyWkXm5vGz5kzZ0p/b/CKC4MDuDax7Ux8/Aa2Qt21P/gtqdrarez2b3t9/fXuWSdOnHinsFDzQ1lZWRUVhOv6UOp0urLQ0NDF/UUmKUFUKtUUrVZ7ng3oQlLSj8uXL5/SvjutTKQBOGJLVIGK9rv+zz333OjIyMiHU5KT1+v1+p9Ee4m2HlVQI3z//fcrxP47fSUJCCO7Wq1eVFJScqSxsdHscDgEkdQOh8Mh1NfXm7Ozs4+q1eq5AK3ZDbcLkS5ccA8iddjZRCxluY4ciYmJbzS3tFiZmktPTz/Ql902mLRLT0//pLnl5tVKjY2NjsTExHUAMKwnfRRvZyIp+iAnGFlwRlJyzPKDd+iKih6eHBT0rPixtS83LAkhqNFovpw6deqfAcABAB7mejPU1tReGjp0aJbNbvPgORI8evSYX3h7e4OPjw956KGH/vfYsWPjnnzyyVfEZDABbumY0iAsW1ar1bxWowljK+DSpdQ9fdkt7fTp0/+Q7iUVFRUd+S48fHb76yMiIh4pKipiTelbnE4nHj58ePlg7SXOktFu8vJERD45OTmaPY+CgoIdopni0cV7kAEJywMA6HS6fX1JJObK//3vf7/baDQ2sY3l/Pz8MHZNTEzMI6lpaaHJyckb1QfUD4pvDyssLDzVVptfXl7y5ptvjuiLg47BrXLIz7Dz9jAtLW2bK9Iw+yOQSbVa7b677757BQBAamrq3tmzZ//ZxT2AFIQQZ0pK8rrZsx/4XwBAo8mU9+QTT9w/bNgw+5YtW76eOXPmcg8PD7GJRgNkZ2eF/vrXv34vJCRk4po1a9LuvPPOUQDARUVF/WXp0qV7BoOKYwWsH3/88X2PLFz4P0M8PNpsxI5SnwkhxOFw2IcNG/ZEYGDgRACAysrKPIvFkkB43hMoxY5SqMVSJLA7HHgpJeX/Vq1aVdyvC+3qOR3aqxIp9ZLLJRL7UYWFhReZh5iUkvI30dh/T5L+wlrbUUEQ8NixY38EAMjKyvqUSaWMy5cjB0vUm40xOjr6pZ60NZCWH3UVeXl5C5j659ygdN/lRYDBwcGevr6+EwGANLe0YHpGRqJKpeL8/f1fam1AQpmj4UEpFTiOo3fdFbQSEYlGo0lmtxp5xx2TxEZXOFg8OLsg2HrwNQ/x1S0YjUbiHpW22DdtbqqqqsYQQoYCADjsdnImLs6pPnCArFixwh8kbf9EcJRSwnFkAiEEN27cKFWxwwHAm+f5hkFAJAoAcPbMmTinzfauQsF5UkqB4zgKwLHtBtLxPhl3dbOMSjbPKBXfb/2QBxguAOVazykh1oyMjDQAAKVSSW+Zkm0pNWtra/UOh8MKAHd4eXmB8plnRv7n22+pTqe7DAC/gdb+RmwFChzHedjt9nREJLGxsW2dOHieNwJAoyAIXF+VUbu6DeLHH3+s//jjjzdJP9uxY8djPj4+Qwkh1C7YCQhtvw86aLh6Lck4DsXjJpyvvvrq8c7+tuJWLMEhhAjW5uZ8ABjv4eFBJk+e/AQh5HRERMTWsWPHzhs2bJgHIx0hxKOurs6ak5Oz7ec//zkWFOQ9zm5lMBg04nWDaQ+O7Nq1S+Hp6cnb7XZh6NCh81a8+GKMK8TplCn3LNFqC457enryQUFBzgULFgj93gW5Q2P7kuuNbZaicvr06b+xDGCDwVC/evXqaQAAkZGRK8rLy3UWiwUtFouzoqIiIyo6aiEAwN69e+dardZmcZMZv/32298PxliSdMzh4eGPuarRWGJi0jOd9tnud0UuabUnUNdriwULFgji6UTfTps27b0JEyb4jRkzZsRLq1ZF2+323y1dunQ/AOwPDQ19EBEd77333iUAgPXr1//qd0t+F+bt7e0JAFxpWWnq8uXLjzIJN9iIlJOTgwAAer2+MDs7+yghMEQQKHIcBxzHCWIPJkIIQdGWuirREZG22o48uw4Rnbm5WVek9x6wPGEAAI1G0yaRki9e7NPIdnR09DKxO5odEdFUbarMysp6Ozo6+i7RG/Pcv3//PRkZGSqTyWRmoYHa2lrH1q1bH+njDeWBhId4xKhXJy/v7gqZgbCRkIrBLgIc9pHhKajVav6pp55SZ2RkTJwxY8ZmjuNg9J2jx42+c/TH48aN21JVVVUuUEHh7eUdcMcdd7T5K+b6epKTk/N8SEhILOvIfyuUbTOP9siRIxPvvffeGB8fn6HibyYSy7p1FXIcsdvtzRqN5nePPPLIFebDSY36AZdIhTrdd1cDkqnf9NXuv6SZFMTExKysrq6uvJkNoK/S54QdOPB4H45pwOc/LS0tuKs20fnz5x/oqo3Y7xLJYjabmpqbqxER6s2W6r6cu1bVjjwhJOyDDz6I/f3vf//yqFEj/zBihO9EABhGCKE8z9daLJaC4uLiH5YvX/5NSUmJ+VaQRJ3hSmVlS2BgoH7EiBEcpRSAkGsCZIgIPM9jo9WKJpPJ6nZ7bUy0Llq0yGfevHl31NTUwOnTp82ZmZlW9llfejDSln3PPffc1Dlz5vhRSoWzZ8+WRkZG6tvvCcKtC27fvn2jJ0+erGhoaEDw9r56HjsANLXGl0h1aanw/PPPm27Leq2uNJvqID249104ZAxI2J+w0wTEXWkciEqS6dOnE4DW8P7t1s6wqwtGbvMoQ4YMGTJkyJAhQ4YMGTJkyJAhQ4YMGTJkyJAhQ4YMGTJkyJAhQ4YMGTJkyJAhQ0av8f8BL8TOKFlkgiEAAAAASUVORK5CYII=" alt="Kooros Moabber, home"></a>
+  <nav class="main-menu" aria-label="Main menu">
+    <a href="/#about">About Me</a>
+    <a href="/#projects">Projects</a>
+    <a href="/#education">Education &amp; Certificates</a>
+    <a href="/#awards">Awards &amp; Patents</a>
+    <a href="/#contact">Contact</a>
+  </nav>
+</div>
+
+<main>
+  <div class="intro">
+    <p class="code">Error 404: page not found</p>
+    <h1>No signal on this address.</h1>
+    <p>The page may have moved, or the link has a typo. Nothing you did broke it, and the rest of the site is working.</p>
+    <p class="tried">You tried to open <b id="tried">an address that does not exist</b></p>
+    <p id="guess" hidden>Did you mean <a id="guessLink" href="/"></a>?</p>
+    <div class="actions">
+      <a class="btn" href="/">Back to main page</a>
+      <button class="btn light" type="button" id="report">Report broken link</button>
+    </div>
+    <p id="reportMsg" role="status"></p>
+  </div>
+
+  <section class="lab" aria-labelledby="labTitle">
+    <h2 id="labTitle">While you're here: clean up this inverter</h2>
+    <p>An inverter builds a sine wave by switching a DC voltage on and off very fast (PWM). A filter removes the switching noise. Drag across the screen, or use the sliders, until the output passes.</p>
+    <div class="scope" id="scope">
+      <canvas id="canvas" role="img" aria-label="Oscilloscope showing the filtered inverter output"></canvas>
+      <div class="verdict" role="status"><span class="badge" id="badge">FAIL</span><span id="why"></span></div>
+      <dl class="meters">
+        <div><dt>Ripple and distortion</dt><dd id="ripple"></dd></div>
+        <div><dt>Signal strength</dt><dd id="gain"></dd></div>
+        <div><dt>Switching losses</dt><dd id="loss"></dd></div>
+      </dl>
+      <label for="fc">Filter cutoff: <output id="fcOut"></output></label>
+      <input type="range" id="fc" min="0" max="1000" value="1000">
+      <label for="fsw">Switching frequency: <output id="fswOut"></output></label>
+      <input type="range" id="fsw" min="2" max="20" value="4">
+    </div>
+    <div class="actions">
+      <button class="btn light" type="button" id="raw" aria-pressed="false">Show raw PWM</button>
+      <button class="btn light" type="button" id="auto">Tune it for me</button>
+    </div>
+    <p class="small">Simplified model: 100 Hz output, ideal second-order filter, no load. Switching losses are shown relative to 2 kHz. Pass means under 5 % ripple with 95 to 105 % signal strength.</p>
+  </section>
+
+  <section aria-labelledby="searchTitle">
+    <h2 id="searchTitle">Search this site</h2>
+    <form class="search" id="search" role="search">
+      <input type="search" id="q" aria-label="Search this site" placeholder="For example: patents" autocomplete="off" enterkeyhint="search">
+      <button class="btn" type="submit">Search</button>
+    </form>
+    <div class="results" id="results" aria-live="polite"></div>
+  </section>
+
+  <section aria-labelledby="routesTitle">
+    <h2 id="routesTitle">Good places to go</h2>
+    <ul class="routes">
+      <li><a href="/#about/experience"><strong>Experiences</strong><span>From telecom hardware in 1993 to system architecture at Volvo Cars.</span></a></li>
+      <li><a href="/#projects/automotive"><strong>Automotive projects</strong><span>Traction inverters, chargers, DCDC converters and EMC filters.</span></a></li>
+      <li><a href="/#projects/research"><strong>Research &amp; publications</strong><span>Papers on inverters, power modules and EMC.</span></a></li>
+      <li><a href="/#contact/contact_form"><strong>Contact form</strong><span>Send a message straight from the site.</span></a></li>
+    </ul>
+  </section>
+</main>
+
+<footer><p>&copy; 2026 Kooros Moabber</p></footer>
+
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  var path = location.pathname;
+  try { path = decodeURIComponent(path); } catch (e) {}
+  $('tried').textContent = location.host + path + location.search;
+
+  /* ---------- Inverter and filter simulation ---------- */
+  var F1 = 100, M = 0.8, N = 20000, PERIODS = 5;
+  var out = new Float32Array(N), pwm = new Float32Array(N);
+  var rawOn = false, passed = false, shift = 0, visible = true;
+
+  function cutoff() { return Math.round(100 * Math.pow(100, $('fc').value / 1000)); }
+
+  function simulate() {
+    var fsw = +$('fsw').value * 1000, fc = cutoff();
+    var w = 2 * Math.PI * fc, q = Math.SQRT1_2, dt = 1 / (F1 * N);
+    var v = 0, dv = 0, i, k;
+    for (i = 0; i < N * PERIODS; i++) {
+      var t = i * dt;
+      var x = (t * fsw) % 1;
+      var carrier = x < 0.5 ? 4 * x - 1 : 3 - 4 * x;
+      var s = M * Math.sin(2 * Math.PI * F1 * t) > carrier ? 1 : -1;
+      dv += dt * (w * w * (s - v) - (w / q) * dv);
+      v += dt * dv;
+      k = i - N * (PERIODS - 1);
+      if (k >= 0) { out[k] = v; pwm[k] = s; }
+    }
+    var a = 0, b = 0;
+    for (i = 0; i < N; i++) {
+      a += out[i] * Math.sin(2 * Math.PI * i / N);
+      b += out[i] * Math.cos(2 * Math.PI * i / N);
+    }
+    a *= 2 / N; b *= 2 / N;
+    var err = 0;
+    for (i = 0; i < N; i++) {
+      var d = out[i] - a * Math.sin(2 * Math.PI * i / N) - b * Math.cos(2 * Math.PI * i / N);
+      err += d * d;
+    }
+    var amp = Math.sqrt(a * a + b * b);
+    return { ripple: 100 * Math.sqrt(err / N) / (amp / Math.SQRT2), gain: 100 * amp / M, fsw: fsw, fc: fc };
+  }
+
+  var canvas = $('canvas'), ctx = canvas.getContext('2d');
+  function draw() {
+    var width = canvas.clientWidth, height = canvas.clientHeight, dpr = window.devicePixelRatio || 1;
+    if (canvas.width !== Math.round(width * dpr)) { canvas.width = Math.round(width * dpr); canvas.height = Math.round(height * dpr); }
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, width, height);
+    ctx.strokeStyle = '#1f2a22'; ctx.lineWidth = 1; ctx.beginPath();
+    for (var g = 1; g < 8; g++) { ctx.moveTo(g * width / 8, 0); ctx.lineTo(g * width / 8, height); }
+    for (var h = 1; h < 4; h++) { ctx.moveTo(0, h * height / 4); ctx.lineTo(width, h * height / 4); }
+    ctx.stroke();
+    function trace(data, color, line) {
+      ctx.strokeStyle = color; ctx.lineWidth = line; ctx.lineJoin = 'round'; ctx.beginPath();
+      var points = Math.round(width * 3);
+      for (var p = 0; p <= points; p++) {
+        var index = (Math.floor(p / points * N * 2) + shift) % N;
+        var y = height / 2 - data[index] * height * 0.32;
+        if (p) ctx.lineTo(p / points * width, y); else ctx.moveTo(0, y);
+      }
+      ctx.stroke();
+    }
+    if (rawOn) trace(pwm, 'rgba(120,170,255,.45)', 1);
+    trace(out, passed ? '#5ee08a' : '#ffd23f', 2);
+  }
+
+  function update() {
+    var r = simulate();
+    var weak = r.gain < 95, strong = r.gain > 105, noisy = r.ripple >= 5;
+    passed = !weak && !strong && !noisy;
+    $('scope').classList.toggle('pass', passed);
+    $('badge').textContent = passed ? 'PASS' : 'FAIL';
+    var why = passed ? 'Clean sine wave. The page is still missing, but at least your inverter works.'
+      : weak ? 'The filter is eating your signal. Raise the cutoff.'
+      : strong ? 'The filter is ringing and boosting the signal. Raise the cutoff.'
+      : 'Too much switching noise. Lower the cutoff or switch faster.';
+    if ($('why').textContent !== why) $('why').textContent = why;
+    $('ripple').textContent = (r.ripple > 99 ? '>99' : r.ripple.toFixed(1)) + ' %';
+    $('gain').textContent = Math.round(r.gain) + ' %';
+    $('loss').textContent = '×' + (r.fsw / 2000).toFixed(1);
+    var fcText = r.fc >= 1000 ? (r.fc / 1000).toFixed(1) + ' kHz' : r.fc + ' Hz';
+    $('fcOut').textContent = fcText;
+    $('fswOut').textContent = r.fsw / 1000 + ' kHz';
+    $('fc').setAttribute('aria-valuetext', fcText);
+    $('fsw').setAttribute('aria-valuetext', r.fsw / 1000 + ' kilohertz');
+    draw();
+  }
+  $('fc').addEventListener('input', update);
+  $('fsw').addEventListener('input', update);
+  $('raw').addEventListener('click', function () {
+    rawOn = !rawOn;
+    this.setAttribute('aria-pressed', String(rawOn));
+    draw();
+  });
+  $('auto').addEventListener('click', function () {
+    $('fsw').value = 10; $('fc').value = 450; update();
+  });
+
+  var dragging = false;
+  function fromPointer(e) {
+    var box = canvas.getBoundingClientRect();
+    $('fc').value = Math.round(1000 * Math.max(0, Math.min(1, (e.clientX - box.left) / box.width)));
+    update();
+  }
+  canvas.addEventListener('pointerdown', function (e) {
+    dragging = true;
+    try { canvas.setPointerCapture(e.pointerId); } catch (err) {}
+    if (e.pointerType === 'mouse') fromPointer(e);
+  });
+  canvas.addEventListener('pointermove', function (e) { if (dragging) fromPointer(e); });
+  ['pointerup', 'pointercancel'].forEach(function (type) {
+    canvas.addEventListener(type, function () { dragging = false; });
+  });
+
+  addEventListener('resize', draw);
+  if (window.IntersectionObserver) new IntersectionObserver(function (entries) { visible = entries[0].isIntersecting; }).observe(canvas);
+  function sweep() {
+    if (visible && !reduced.matches && !document.hidden) { shift = (shift + 60) % N; draw(); }
+    requestAnimationFrame(sweep);
+  }
+  update();
+  requestAnimationFrame(sweep);
+
+  /* ---------- Links, search and "did you mean" ---------- */
+  var links = [
+    ['/', 'Main page', 'home index start'],
+    ['/#about/summary', 'Summary', 'about me profile cv resume'],
+    ['/#about/experience', 'Experiences', 'experience work volvo ikco career jobs'],
+    ['/#about/competences', 'Competences', 'competence skills leadership architecture safety emc'],
+    ['/#about/IT_Skills', 'IT Skills', 'software tools programming matlab altium python autosar'],
+    ['/#projects/automotive', 'Automotive projects', 'project inverter obc dcdc charger emc filter volvo'],
+    ['/#projects/non_automotive', 'Non-automotive projects', 'project ecg eeg laundry autoclave diffusion measurement medical'],
+    ['/#projects/research', 'Research & Publications', 'research publications papers articles pcim scholar'],
+    ['/#education/academic', 'Academic education', 'education university chalmers tehran degree mba'],
+    ['/#education/professional', 'Professional education', 'education pmp blackbelt training'],
+    ['/#education/certificates', 'Certificates', 'certificate certification iso 26262 cybersecurity'],
+    ['/#awards/awardsList', 'Awards', 'award prize'],
+    ['/#awards/patents', 'Patents', 'patent invention'],
+    ['/#awards/memberships', 'Memberships', 'membership ieee ecpe'],
+    ['/#contact/contacts', 'Contact', 'email phone linkedin telephone'],
+    ['/#contact/contact_form', 'Contact form', 'contact message write form']
+  ];
+  function norm(s) {
+    return s.toLowerCase().replace(/\.(html?|php)\b/g, ' ').replace(/[^a-z0-9]+/g, ' ').trim();
+  }
+  function distance(a, b) {
+    var d = [], i, j;
+    for (i = 0; i <= a.length; i++) d[i] = [i];
+    for (j = 0; j <= b.length; j++) d[0][j] = j;
+    for (i = 1; i <= a.length; i++) for (j = 1; j <= b.length; j++) {
+      d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
+    }
+    return d[a.length][b.length];
+  }
+  function matches(query) {
+    var words = norm(query).split(' ').filter(function (w) { return w && w !== 'content'; });
+    return links.map(function (link) {
+      var label = norm(link[1]).split(' ');
+      var keys = label.concat(link[2].split(' '));
+      var score = words.reduce(function (sum, word) {
+        return sum + keys.reduce(function (best, key, index) {
+          var s = 0;
+          if (key === word) s = 3;
+          else if (word.length > 2 && key.indexOf(word) === 0) s = 2;
+          else if (word.length > 3) {
+            var similar = 1 - distance(word, key) / Math.max(word.length, key.length);
+            if (similar >= 0.7) s = similar;
+          }
+          if (s && index < label.length) s += 0.5;
+          return Math.max(best, s);
+        }, 0);
+      }, 0);
+      return { link: link, score: score };
+    }).filter(function (r) { return r.score > 0; })
+      .sort(function (a, b) { return b.score - a.score; })
+      .map(function (r) { return r.link; });
+  }
+  var best = matches(path)[0];
+  if (best) {
+    $('guess').hidden = false;
+    $('guessLink').href = best[0];
+    $('guessLink').textContent = best[1];
+  }
+  function showResults() {
+    var box = $('results'), query = $('q').value.trim();
+    box.textContent = '';
+    if (!query) return;
+    var found = matches(query).slice(0, 5);
+    if (!found.length) {
+      var p = document.createElement('p');
+      p.textContent = 'Nothing found for "' + query + '". Try another word, or ask through the contact form.';
+      box.appendChild(p);
+      found = [links[links.length - 1]];
+    }
+    found.forEach(function (link) {
+      var a = document.createElement('a');
+      a.href = link[0]; a.textContent = link[1];
+      box.appendChild(a);
+    });
+  }
+  $('q').addEventListener('input', showResults);
+  $('search').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var found = matches($('q').value);
+    if (found.length) location.href = found[0][0];
+    else showResults();
+  });
+
+  /* ---------- Report through the same Worker as the contact form ---------- */
+  $('report').addEventListener('click', function () {
+    var button = this, message = $('reportMsg');
+    var report = 'Broken link: ' + location.href + '\nCame from: ' + (document.referrer || 'unknown');
+    button.disabled = true;
+    message.textContent = 'Sending…';
+    fetch('/contact-api', {
+      method: 'POST',
+      body: new URLSearchParams({
+        name: '404 page',
+        email: 'kooros@moabber.com',
+        subject: 'Broken link on moabber.com',
+        message: report
+      })
+    }).then(function (response) {
+      return response.text().then(function (text) {
+        if (!response.ok || /unsuccess/i.test(response.url) || /has not been sent/i.test(text)) throw new Error('not sent');
+        message.textContent = 'Thank you, the report has been sent.';
+      });
+    }).catch(function () {
+      button.disabled = false;
+      message.textContent = 'The report could not be sent. ';
+      var a = document.createElement('a');
+      a.href = 'mailto:kooros@moabber.com?subject=' + encodeURIComponent('Broken link on moabber.com') + '&body=' + encodeURIComponent(report);
+      a.textContent = 'Email it instead';
+      message.appendChild(a);
+    });
+  });
+})();
+</script>
+</body>
+</html>
